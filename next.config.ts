@@ -1,7 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  basePath: '/chara', 
-  // 他に既存の設定があれば、それは消さずに残してください
+  // basePath設定を削除しました
 };
 
 export default nextConfig;
